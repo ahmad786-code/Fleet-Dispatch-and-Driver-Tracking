@@ -1,0 +1,6 @@
+{
+  "name": "Fleet Dispatch and Driver Tracking",
+  "description": "A highly interactive, real-time fleet dispatch and driver tracking prototype with a mobile-first driver app and centralized dispatch control room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
